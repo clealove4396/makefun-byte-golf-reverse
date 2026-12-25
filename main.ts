@@ -1,1 +1,1 @@
-import r from'fs';r.writeSync(1,`${r.readFileSync(0)}`.replace(/[^\n]+|\n$/g,l=>l==`\n`?'':[...l].reverse().join``))
+r=require('fs');r.writeSync(1,(r.readFileSync(0)+'').replace(/[^\n]+|\n$/g,l=>l=='\n'?'':[...l].reverse().join``))

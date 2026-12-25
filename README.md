@@ -6,7 +6,7 @@
 
 Competition: https://make.fun/c/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9
 
-`main.ts` is 116 bytes. It reads all of stdin as UTF-8, reverses each
+`main.ts` is 114 bytes. It reads all of stdin as UTF-8, reverses each
 line by Unicode code point (spread iteration, so astral characters stay
 intact), and writes the lines joined by `\n`. A single trailing `\n`
 does not start a new empty line and is not reproduced; a final partial
