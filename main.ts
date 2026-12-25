@@ -1,0 +1,1 @@
+import{readFileSync as r}from'fs';process.stdout.end(`${r(0)}`.replace(/[^\n]+|\n$/g,l=>l=='\n'?'':[...l].reverse().join``))
